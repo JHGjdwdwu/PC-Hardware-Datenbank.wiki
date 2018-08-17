@@ -5,7 +5,7 @@ Das Programm dient dazu die Hardware in der PC-Gruppe zu verwalten und vielleich
 <h3>Der Login:</h3>
 Beim Login ist zu beachten das die groß und Kleinschreibung nicht nur für das Password sondern auch für den Benutzernamen beachtet werden muss.
 <br>
-<p align="center"> <img src="https://share-your-photo.com/img/089da82590_album.png" alt="Login.png"> </p>
+<p align="center"> <img src="https://share-your-photo.com/img/ce196e931e_album.png" alt="Login.png"> </p>
 <br>
 <h3>Alls Admin:</h3>
 Hat man sich als Admin eingeloggt kommt eine Übersicht wo man sehen kann welche Datenbanken bereits erstellt sind, des weiteren kann man den Pfad für die Speicherung der Datenbanken hier bestimmen und das Fenster öffnen mit der Benutzerverwaltung.
