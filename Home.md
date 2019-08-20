@@ -1,6 +1,4 @@
-<frameset>
-    <frame src="https://github.com/JHGjdwdwu/PC-Hardware-Datenbank/blob/master/PC%20Hardware%20Datenbank/Wiki/index.html" name="wiki">
-</frameset>
+[Wiki](https://github.com/JHGjdwdwu/PC-Hardware-Datenbank/blob/master/PC%20Hardware%20Datenbank/Wiki/index.html)
 
 <h1>PC-Hardware-Datenbank</h1>
 
