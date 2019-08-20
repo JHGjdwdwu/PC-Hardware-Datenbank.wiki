@@ -1,3 +1,7 @@
+<frameset>
+    <frame src="https://github.com/JHGjdwdwu/PC-Hardware-Datenbank/blob/master/PC%20Hardware%20Datenbank/Wiki/index.html" name="wiki">
+</frameset>
+
 <h1>PC-Hardware-Datenbank</h1>
 
 Das Programm dient dazu die Hardware in der PC-Gruppe zu verwalten und vielleicht später auch in anderen Bereichen weiter zu verwenden. Beim ersten Start des Programms kann sich nur der Admin mit dem Password sudo anmelden er muss den Pfad für die Datenbanken angeben und Benutzer anlegen die dann die Datenbank pflegen dürfen.
