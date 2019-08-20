@@ -1,0 +1,85 @@
+<h1>PC-Hardware-Datenbank</h1>
+<h2>Benutzerhandbuch</h2>
+<img src="https://github.com/JHGjdwdwu/PC-Hardware-Datenbank/blob/master/PC%20Hardware%20Datenbank/Wiki/img/Hardware.png" alt="Hardware Symbol"><br />
+
+<h2>Datenbank:</h2>
+Zuerst sollte man die Datenbank Installieren dann die Software.
+
+<h2>Programm-Installation:</h2>
+Nach der Installation kommt gleich ein Hinweis das man die Datenbank angeben soll hier kann man 
+wählen welche Datenbank man verwenden möchte. Dazu wird die IP-Adresse des Servers angeben 
+der die Datenbank hostet sowie der Name der Datenbank der lautet pc-hardware-datenbank wen 
+man keine eigene modifizierte Datenbank verwendet. Der Benutzername und das Password werden 
+vom Administrator bestimmt, der den Datenbank Server installiert hier den Administrator fragen. 
+Nachdem man die Daten gespeichert hatte kommt eine Bestätigung das die Daten erfolgreich 
+gespeichert worden sind und wir können das Fenster schließen.
+<img src="https://github.com/JHGjdwdwu/PC-Hardware-Datenbank/blob/master/PC%20Hardware%20Datenbank/Wiki/img/1.PNG"><br />
+
+<h2>Erster-Login:</h2>
+<img src="https://github.com/JHGjdwdwu/PC-Hardware-Datenbank/blob/master/PC%20Hardware%20Datenbank/Wiki/img/2.PNG"><br />
+Beim ersten Login gibt es nur einen Benutzer, mit dem man nun Benutzer erstellen muss, bitte den 
+Standard Benutzer ersetzen durch einen eigenen der nicht jedem bekannt ist.
+Achtung hier kann man sich ausschließen!!! Bitte immer einen Administrator Account behalten, 
+mit dem man sich wieder einloggen kann.
+<h4>Achtung hier kann man sich ausschließen!!! Bitte immer einen Administrator Account behalten, 
+mit dem man sich wieder einloggen kann.</h4>
+
+Benutzer: root
+
+Password: sudo
+
+Als Administrator kommen wir automatisch in das Administrationsmenü wo wir die Datenbank 
+bestimmen und Benutzer verwalten können. Des Weiteren können wir auch Dateien eingeben oder 
+Daten, die bereits eingegeben worden sind betrachten.
+
+
+<img src="https://github.com/JHGjdwdwu/PC-Hardware-Datenbank/blob/master/PC%20Hardware%20Datenbank/Wiki/img/3.PNG"><br />
+<h2>Benutzer-Verwalten:</h2>
+Zunächst sollte man den Administrator ändern dazu klickt man doppelt in der Tabelle den Benutzer 
+root an. Nun sollten die Felder oben ausgefüllt sein die man bearbeiten kann hier ändert man den 
+Namen und Password. Danach lägt man Benutzer an, die mit der Datenbank arbeiten sollen bei den 
+Rechten hat man die Möglichkeit von:
+<br \><br \>
+<img src="https://github.com/JHGjdwdwu/PC-Hardware-Datenbank/blob/master/PC%20Hardware%20Datenbank/Wiki/img/4.PNG"><br />
+<h4>lesen</h4>
+Die eingegebenen Daten betrachten aber nicht ändern oder löschen.
+<h4>schreiben</h4>
+Neue Daten eingeben und daraus einen QR-Coder drucken. Bereits eingegebene Daten können nicht 
+verändert werden.
+<h4>lesen+löschen</h4>
+Damit kann man Daten betrachten und auch löschen aber in der Version 1.0.0 noch nicht bearbeiten.
+<h4>lesen+schreiben</h4>
+So kann man neue Daten eingeben und daraus einen QR-Coder drucken. Auch kann man bereits 
+eingegebene Daten betrachten aber nicht bearbeiten oder löschen.
+<h4>lessen+löschen+schreiben</h4>
+Man kann Daten eingeben QR-Coder daraus drucken, Daten betrachten und auch löschen. Was man 
+mit der Version 1.0.0 nicht kann ist Daten zu bearbeiten.
+<h4>root</h4>
+Alls root kann man alles was die anderen Rechte hergeben und die Datenbank bestimmen. Auch 
+kann man Benutzer verwalten und so Rechte vergeben.
+<h4>Hinweis:</h4>
+Das vergebene Password wird verschlüsselt in der Datenbank gespeichert und so auch im Feld 
+unkenntlich angezeigt damit die Länge nicht bestimmt werden kann!
+<h2>Dateien-Eingeben:</h2>
+Wen wir Daten eingeben wollen wählen wir im Menü zunächst die Art der Hardware zum Beispiel 
+eine Grafikkarte. Dieses Menü können wir sehr flexibel auf dem Desktop platzieren so dass wir es als 
+Leiste an der Seite platzieren können wen man mehr eingeben möchte. So dass man Festplatten und 
+Grafikkarten eingeben kann ohne, dass man immer wieder Fenster schließen offen muss.
+<br \><br \>
+<img src="https://github.com/JHGjdwdwu/PC-Hardware-Datenbank/blob/master/PC%20Hardware%20Datenbank/Wiki/img/5.PNG"><br /><br \>
+Wenn man nun einen Hardwaretype gewählt hat ersehnt ein individuelles Formular für die 
+Hardware. Einige Felder besitzen eine Unterstützung für die Eingabe von Daten so das man 
+Vorschläge bekommt. Hat man alles ausgefüllt kann man die Daten speichern und man wird gefragt 
+ob man einen QR-Code drucken möchte. Alternativ kann man auch über die Schaltfläche einen QR-
+Coder drucken.
+<h4>Hinweis:</h4>
+In der Version 1.0.0 ist das die letzte Möglichkeit einen QR-Coder zu erzeugen!
+<br \><br \>
+<img src="https://github.com/JHGjdwdwu/PC-Hardware-Datenbank/blob/master/PC%20Hardware%20Datenbank/Wiki/img/6.PNG"><br />
+<h2>Daten-Betrachten:</h2>
+Das ist in der Version 1.0.0 noch sehr eingeschränkt und man kann hier nur Listen betrachten was in 
+der jeweiligen Kategorie eingetragen worden ist. Eine detaillierte suche ist leider nicht möglich auch 
+das Ändern von Daten ist nicht möglich. Man muss einen Eintrag neu schreiben und den alten 
+löschen wen man eine Änderung Vornamen möchte.
+<br \><br \>
+<img src="https://github.com/JHGjdwdwu/PC-Hardware-Datenbank/blob/master/PC%20Hardware%20Datenbank/Wiki/img/7.PNG"><br />
