@@ -1,35 +1,147 @@
-[Wiki](https://github.com/JHGjdwdwu/PC-Hardware-Datenbank/blob/master/PC%20Hardware%20Datenbank/Wiki/index.html)
+<!DOCTYPE html>
 
-<h1>PC-Hardware-Datenbank</h1>
+<html lang="de" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Wiki PC-Hardware-Datenbank</title>
+    <style>
+        .mitte {
+            text-align: center; /*Objekte mittig setzen*/
+            display: block; /*Objekte mittig setzen als Block*/
+            margin-left: auto; /*Objekte mittig setzen Links*/
+            margin-right: auto; /*Objekte mittig setzen Rechts*/
+        }
+        .rot {
+            color: red; /*Schriftfarbe*/
+        }
 
-Das Programm dient dazu die Hardware in der PC-Gruppe zu verwalten und vielleicht später auch in anderen Bereichen weiter zu verwenden. Beim ersten Start des Programms kann sich nur der Admin mit dem Password sudo anmelden er muss den Pfad für die Datenbanken angeben und Benutzer anlegen die dann die Datenbank pflegen dürfen.
+        .fett {
+            font-weight: bold; /*Fett Schrift*/
+        }
+        .ico_hard {
+            max-width: 20%; /*Breite*/
+            height: auto; /*Höhe*/
+        }
+        .ico_db {
+            height: 5%; /*Höhe*/
+            width: 5%; /*Breite*/
+        }
+        .titel {
+            font-size: 200%; /*Schriftgröße*/
+            line-height: 2; /*Zeilenhöhe*/
+        }
+        .utitel {
+            font-size: 150%; /*Schriftgröße*/
+        }
+        .text {
+            font-size: 130%; /*Schriftgröße*/
+        }
+        .inpunkt {
+            font-size: 130%; /*Schriftgröße*/
+            color: black; /*Schriftfarbe*/
+            text-decoration: none; /*Unterstreichung entfernen*/
+        }
+        .png {
+            height: 30%; /*Höhe*/
+            width: 30%; /*Breite*/
+        }
+    </style>
+</head>
+<body>
+    <a class="titel rot fett">PC-Hardware-Datenbank</a><br />
+    <a class="utitel fett">Benutzerhandbuch</a><br />
 
-<h3>Der Login:</h3>
-Beim Login ist zu beachten das die groß und Kleinschreibung nicht nur für das Password sondern auch für den Benutzernamen beachtet werden muss.
-<br>
-<p align="center"> <img src="https://share-your-photo.com/img/ce196e931e_album.png" alt="Login.png"> </p>
-<br>
-<h3>Alls Admin:</h3>
-Hat man sich als Admin eingeloggt kommt eine Übersicht wo man sehen kann welche Datenbanken bereits erstellt sind, des weiteren kann man den Pfad für die Speicherung der Datenbanken hier bestimmen und das Fenster öffnen mit der Benutzerverwaltung.
-<br>
-<p align="center"> <img src="https://share-your-photo.com/img/b4ec22afa3_album.png" alt="Admin.png"> </p>
-<br>
-<h3>Die Benutzerverwaltung:</h3>
-In der Benutzerverwaltung kann man Benutzer erstellt und löschen bei der Erstellung gibt man einen Benutzernamen, Password und Rechte an die der Benutzer haben soll. Möchte man  das ein Benutzer mehrere Rechte hat muss man ihn mehr mal anlegen dabei ist zu beachten das der Benutzername übereinstimmen muss nicht aber das Password. Ist das Password aber das selbe wird man beim Einlagen gefragt was man machen möchte zum Beispiel: Daten eintragen oder Betrachten. Möchte man einem Benutzer bestimme Rechte entziehen so sucht man den Benutzer mit den entsprechenden Rechten in der Liste und klickt auf Löschen. Wenn ein Benutzer ganz verschwinden soll wiederholt man den Vorgang so oft bis es den Benutzer nicht mehr gibt.
-<br>
-<p align="center"> <img src="https://share-your-photo.com/img/be03b2a85d_album.png" alt="Benuzer.png"> </p>
-<br>
-<h3>Zu den Rechten:</h3>
-Es gibt 4 verschiedene Rechte die wären:
-lesen = Darf die Datenbank nach Eintragungen durchsuchen
-schreiben = Darf Eintragungen in die Datenbank vornehmen
-löschen = Darf Eintragungen aus der Datenbank löschen
-root = Darf alles!
+    <img class="ico_hard mitte" src="./img/Hardware.png" alt="Hardware Symbol"><br />
 
-<h3>Mit den Recht schreiben:</h3>
-Hat man die Rechte schreiben so erscheint ein Fenster mit vielen Schaltflächen bei den je eine Datenbank angesprochen wird. Jede Datenbank hat ihren Hardwarebereich was unter anderem über die Bilder klar zuerkennen ist. Zudem öffnet sich zu jedem Bereich eine andere Eingabemaske die einen die Eingabe erleichtern soll.
-<br>
-<p align="center"> <img src="https://share-your-photo.com/img/2a9533d4d9_album.png" alt="Mainboard.png"> </p>
-<br>
-<p align="center"> <img src="https://share-your-photo.com/img/914c4dbc4a_album.png" alt="Netzwerk Karte.png"> </p>
-<br>
+    <a class="utitel fett">Inhaltsverzeichnis</a><br />
+    <a class="inpunkt" href="#db">→ Datenbank installation</a><br />
+    <a class="inpunkt" href="#install">→ Programm installation</a><br />
+    <a class="inpunkt" href="#login">→ erster Login</a><br />
+    <a class="inpunkt" href="#user">→ Benuzer verwalten</a><br />
+    <a class="inpunkt" href="#input">→ Daten eingeben</a><br />
+    <a class="inpunkt" href="#show">→ Daten betrachten</a><br /><br /><br /><br /><br />
+
+
+    <img class="ico_db mitte" src="./img/DB.png" alt="Datenbank Symbol"><br /><br /><br />
+
+
+    <a class="text fett" id="db">Datenbank installation:</a><br />
+    <a class="text">Zuerst sollte man die Datenbank Installieren dann die Software.</a><br /><br /><br />
+
+    <a class="text fett" id="install">Programm installation:</a><br />
+    <a class="text">
+        Nach der Installation kommt gleich ein Hinweis das man die Datenbank angeben soll hier kann man wählen welche Datenbank man verwenden möchte.
+        Dazu wird die IP-Adresse des Servers angeben der die Datenbank hostet sowie der Name der Datenbank der lautet pc-hardware-datenbank wen man keine eigene modifizierte Datenbank verwendet.
+        Der Benutzername und das Password werden vom Administrator bestimmt, der den Datenbank Server installiert hier den Administrator fragen.
+        Nachdem man die Daten gespeichert hatte kommt eine Bestätigung das die Daten erfolgreich gespeichert worden sind und wir können das Fenster schließen.
+    </a><br /><br /><br />
+    <img class="png mitte" src="./img/1.png" alt="Config GUI"><br />
+
+
+    <a class="text fett" id="login">Erster-Login:</a><br />
+    <img class="png mitte" src="./img/2.png" alt="Login GUI"><br />
+    <a class="text">Beim ersten Login gibt es nur einen Benutzer, mit dem man nun Benutzer erstellen muss, bitte den Standard Benutzer ersetzen durch einen eigenen der nicht jedem bekannt ist.</a><br />
+    <a class="text rot">Achtung hier kann man sich ausschließen!!! Bitte immer einen Administrator Account behalten, mit dem man sich wieder einloggen kann.</a><br />
+    <a class="text">Benuzer: </a><a class="text rot">root</a><br />
+    <a class="text">Password: </a><a class="text rot">sudo</a><br />
+    <a class="text">
+        Als Administrator kommen wir automatisch in das Administrationsmenü wo wir die Datenbank bestimmen und Benutzer verwalten können.
+        Des Weiteren können wir auch Dateien eingeben oder Daten, die bereits eingegeben worden sind, betrachten.
+    </a><br />
+    <img class="png mitte" src="./img/3.png" alt="Login GUI"><br />
+
+
+    <a class="text fett" id="user">Benutzer verwalten:</a><br />
+    <a class="text">
+        Zunächst sollte man den Administrator ändern dazu klickt man doppelt in der Tabelle den Benutzer
+        root an. Nun sollten die Felder oben ausgefüllt sein die man bearbeiten kann hier ändert man den
+        Namen und Password. Danach lägt man Benutzer an, die mit der Datenbank arbeiten sollen bei den
+        Rechten hat man die Möglichkeit von:
+    </a><br />
+    <img class="png mitte" src="./img/4.png" alt="Login GUI"><br />
+    <a class="text fett">lessen</a><br />
+    <a class="text">Die eigegebenen Daten betrachten aber nicht ändern oder löschen.</a><br />
+    <a class="text fett">schreiben</a><br />
+    <a class="text">Neue Daten eingeben und daraus einen QR-Coder drucken. Bereits eingegebene Daten können nicht verändert werden.</a><br />
+    <a class="text fett">lessen+löschen</a><br />
+    <a class="text">Damit kann man Daten betrachten und auch löschen aber in der Version 1.0.0 noch nicht bearbeiten.</a><br />
+    <a class="text fett">lessen+schreiben</a><br />
+    <a class="text">So kann man neue Daten eingeben und daraus einen QR-Coder drucken. Auch kann man bereits eingegebene Daten betrachten aber nicht bearbeiten oder löschen.</a><br />
+    <a class="text fett">lessen+löschen+schreiben</a><br />
+    <a class="text">Man kann Daten eingeben QR-Coder daraus drucken, Daten betrachten und auch löschen. Was man mit der Version 1.0.0 nicht kann ist Daten zu bearbeiten.</a><br />
+    <a class="text fett">root</a><br />
+    <a class="text">Alls root kann man alles was die anderen Rechte hergeben und die Datenbank bestimmen. Auch kann man Benutzer verwalten und so Rechte vergeben.</a><br />
+    <a class="text rot">Hinweis: </a><br />
+    <a class="text">Das vergebene Password wird verschlüsselt in der Datenbank gespeichert und so auch im Feld unkenntlich angezeigt damit die länge nicht bestimmt werden kann!</a><br />
+
+
+    <a class="text fett" id="input">Dateien eingeben:</a><br />
+    <a class="text">
+        Wen wir Daten eingeben wollen wählen wir im Menü zunächst die Art der Hardware zum Beispiel eine Grafikkarte.
+        Dieses Menü können wir sehr flexibel auf dem Desktop platzieren so dass wir es als
+        Leiste an der Seite platzieren können wen man mehr eingeben möchte. So dass man Festpatten und
+        Grafikkarten eingeben kann ohne, dass man immer wieder Fenster schließen offen muss.
+    </a><br />
+    <img class="png mitte" src="./img/5.png" alt="Login GUI"><br />
+    <a class="text">
+        Wenn man nun einen Hardwaretype gewählt hat ersehnt ein individuelles Formular für die
+        Hardware. Einige Felder besitzen eine Unterstützung für die Eingabe von Daten so das man
+        Vorschläge bekommt. Hat man alles ausgefüllt kann man die Daten speichern und man wird gefragt
+        ob man einen QR-Code drucken möchte. Alternativ kann man auch über die Schaltfläche einen QR-
+        Coder drucken.
+    </a><br />
+    <a class="text rot">Hinweis: </a><br />
+    <a class="text">In der Version 1.0.0 ist das die letzte Möglichkeit einen QR-Coder zu erzeugen!</a><br />
+    <img class="png mitte" src="./img/6.png" alt="Login GUI"><br />
+
+
+    <a class="text fett" id="show">Daten-Betrachten:</a><br />
+    <a class="text">
+        Das ist in der Version 1.0.0 noch sehr eingeschränkt und man kann hier nur Listen betrachten was in
+        der jeweiligen Kategorie eingetragen worden ist. Eine detaillierte suche ist leider nicht möglich auch
+        das Ändern von Daten ist nicht möglich. Man muss einen Eintrag neu schreiben und den alten
+        löschen wen man eine Änderung Vornamen möchte.
+    </a><br />
+    <img class="png mitte" src="./img/7.png" alt="Login GUI"><br />
+</body>
+</html>
